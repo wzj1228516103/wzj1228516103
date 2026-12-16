@@ -17,7 +17,7 @@
 
 ## Personal Website
 
-[Visit my personal website](https://wzj1228516103.github.io/jackson-wu-portfolio/?lang=en)
+[Visit my personal website](https://wzj1228516103.github.io/jackson-wu-portfolio/?lang=en) · [▶ Watch the 64-second tour](https://wzj1228516103.github.io/jackson-wu-portfolio/?lang=en#tour) (Mandarin with Chinese captions)
 
 Explore my projects, view my printable résumé, or ask the streaming AI chat
 about my work. After each reply, the chat suggests questions to ask next.
