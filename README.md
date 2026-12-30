@@ -3,16 +3,7 @@
 
 # `JacksonWu`
 
-### AI Application Engineer · Backend Systems Builder
-
-`models are components. systems are the product.`
-
-[![Python](https://img.shields.io/badge/Python-0d1117?style=flat-square&logo=python&logoColor=3776AB)](https://www.python.org/)
-[![Java](https://img.shields.io/badge/Java-0d1117?style=flat-square&logo=openjdk&logoColor=ED8B00)](https://www.java.com/)
-[![LangGraph](https://img.shields.io/badge/LangGraph-0d1117?style=flat-square&logo=langchain&logoColor=1C3C3C)](https://langchain-ai.github.io/langgraph/)
-[![FastAPI](https://img.shields.io/badge/FastAPI-0d1117?style=flat-square&logo=fastapi&logoColor=009688)](https://fastapi.tiangolo.com/)
-[![Docker](https://img.shields.io/badge/Docker-0d1117?style=flat-square&logo=docker&logoColor=2496ED)](https://www.docker.com/)
-
+### AI Application Engineer
 </div>
 
 ## Personal Website
